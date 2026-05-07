@@ -1,0 +1,229 @@
+/* Подключение шрифта Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Базовые стили */
+body {
+    font-family: 'Roboto', 'Arial', sans-serif;
+    margin: 10px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 5px;
+}
+
+.logo-container {
+    position: relative;
+    display: inline-block;
+}
+
+.logo {
+    max-width: 150px;
+    height: auto;
+}
+
+.page-title {
+    text-align: center;
+    flex-grow: 1;
+    margin: 0;
+    font-size: 16px;
+    font-family: 'Roboto', 'Arial', sans-serif;
+    font-weight: 700;
+}
+
+.content {
+    margin-top: 20px;
+}
+
+.calendar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.calendar-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.month {
+    width: calc(16.6% - 8px);
+    border: 1px solid #ccc;
+    padding: 3px;
+    font-size: 11px;
+    box-sizing: border-box;
+}
+
+.month h2 {
+    font-family: 'Roboto', 'Arial', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    margin: 5px 0;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: center;
+    padding: 2px;
+    font-size: 10px;
+    border: 1px solid #ddd;
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+.date-link {
+    text-decoration: none;
+    color: black;
+    display: block;
+    min-height: 18px;
+    line-height: 18px;
+    font-size: 12px;
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+.sun,
+.holiday-day {
+    background-color: red;
+    color: white;
+}
+
+#event-form {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: #f9f9f9;
+}
+
+#event-form label,
+#event-form textarea,
+#event-form button {
+    display: block;
+    margin-bottom: 10px;
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+#event-form input[type="text"] {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
+    font-family: 'Roboto', 'Arial', sans-serif;
+    box-sizing: border-box;
+}
+
+#event-form textarea {
+    width: 100%;
+    height: 80px;
+    resize: vertical;
+    font-family: 'Roboto', 'Arial', sans-serif;
+    box-sizing: border-box;
+}
+
+#event-form button {
+    background: #0079c2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.legend {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.legend h3 {
+    margin: 0 0 10px 0;
+    font-family: 'Roboto', 'Arial', sans-serif;
+    font-weight: 700;
+}
+
+.legend ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.legend li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+.legend-item {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.holiday-day.legend-item {
+    background-color: red;
+}
+
+.sun.legend-item {
+    background-color: red;
+}
+
+.no-event.legend-item {
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+
+/* Ссылка назад – синяя */
+.back-link {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1.5px;
+    color: #0079c2;
+    font-size: 14px;
+    font-weight: 500;
+    background: none;
+    padding: 0;
+    transition: opacity 0.3s;
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+.back-link:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .back-link {
+        top: 15px;
+        left: 15px;
+        font-size: 12px;
+    }
+    
+    .month {
+        width: calc(33.33% - 8px);
+    }
+    
+    .legend ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .page-title {
+        font-size: 14px;
+    }
+}
